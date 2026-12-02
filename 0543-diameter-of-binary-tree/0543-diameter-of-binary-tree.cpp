@@ -16,7 +16,7 @@ public:
         height(root,maxi);
         return maxi;
     }
-    private:
+    // private:
     int height(TreeNode* node,int&maxi){
         if(node==NULL)return 0;
         int lh=height(node->left,maxi);
